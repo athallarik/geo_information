@@ -1,0 +1,57 @@
+[
+ {
+  "Kode_Kws": "A01",
+  "Nama": "A01_kawasan_pemukiman",
+  "Luas_Kws_m2": 296.5,
+  "Beririsan": "Ya",
+  "Luas_Irisan_m2": 296.5,
+  "Persen_Irisan": 100.0,
+  "Buffer_Titik": "P21, P22, P23",
+  "Buffer_Jalur": "",
+  "Titik_di_Dalam": ""
+ },
+ {
+  "Kode_Kws": "A02",
+  "Nama": "A02_kawasan_ditlantas_polri",
+  "Luas_Kws_m2": 361.3,
+  "Beririsan": "Ya",
+  "Luas_Irisan_m2": 361.3,
+  "Persen_Irisan": 100.0,
+  "Buffer_Titik": "P20",
+  "Buffer_Jalur": "",
+  "Titik_di_Dalam": ""
+ },
+ {
+  "Kode_Kws": "A03",
+  "Nama": "A03_kawasan_permukiman",
+  "Luas_Kws_m2": 279.8,
+  "Beririsan": "Ya",
+  "Luas_Irisan_m2": 279.8,
+  "Persen_Irisan": 100.0,
+  "Buffer_Titik": "P21, P22, P23",
+  "Buffer_Jalur": "",
+  "Titik_di_Dalam": ""
+ },
+ {
+  "Kode_Kws": "A04",
+  "Nama": "A04_kawasan_perdagangan",
+  "Luas_Kws_m2": 26998.3,
+  "Beririsan": "Ya",
+  "Luas_Irisan_m2": 14106.0,
+  "Persen_Irisan": 52.2,
+  "Buffer_Titik": "P11, P24",
+  "Buffer_Jalur": "",
+  "Titik_di_Dalam": "P24"
+ },
+ {
+  "Kode_Kws": "A05",
+  "Nama": "A05_kawasan_pemukiman_kembang_sari",
+  "Luas_Kws_m2": 5535.2,
+  "Beririsan": "Tidak",
+  "Luas_Irisan_m2": 0.0,
+  "Persen_Irisan": 0.0,
+  "Buffer_Titik": "",
+  "Buffer_Jalur": "",
+  "Titik_di_Dalam": ""
+ }
+]

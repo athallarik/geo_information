@@ -1,0 +1,242 @@
+[
+ {
+  "ID_Asal": "P01",
+  "Jenis_Asal": "Bank Sampah",
+  "ID_Dekat": "P04",
+  "Jns_Dekat": "Pembuangan Sampah Liar",
+  "Jarak_m": 1018.67,
+  "Timbal_Blk": "Tidak"
+ },
+ {
+  "ID_Asal": "P02",
+  "Jenis_Asal": "TPS",
+  "ID_Dekat": "P10",
+  "Jns_Dekat": "TPS",
+  "Jarak_m": 295.84,
+  "Timbal_Blk": "Ya"
+ },
+ {
+  "ID_Asal": "P03",
+  "Jenis_Asal": "TPS",
+  "ID_Dekat": "P06",
+  "Jns_Dekat": "TPS",
+  "Jarak_m": 621.11,
+  "Timbal_Blk": "Ya"
+ },
+ {
+  "ID_Asal": "P04",
+  "Jenis_Asal": "Pembuangan Sampah Liar",
+  "ID_Dekat": "P29",
+  "Jns_Dekat": "TPS",
+  "Jarak_m": 752.46,
+  "Timbal_Blk": "Tidak"
+ },
+ {
+  "ID_Asal": "P05",
+  "Jenis_Asal": "Tempat Pembakaran Sampah",
+  "ID_Dekat": "P10",
+  "Jns_Dekat": "TPS",
+  "Jarak_m": 1183.02,
+  "Timbal_Blk": "Tidak"
+ },
+ {
+  "ID_Asal": "P06",
+  "Jenis_Asal": "TPS",
+  "ID_Dekat": "P03",
+  "Jns_Dekat": "TPS",
+  "Jarak_m": 621.11,
+  "Timbal_Blk": "Ya"
+ },
+ {
+  "ID_Asal": "P07",
+  "Jenis_Asal": "TPS",
+  "ID_Dekat": "P08",
+  "Jns_Dekat": "Tempat Pembakaran Sampah",
+  "Jarak_m": 357.81,
+  "Timbal_Blk": "Ya"
+ },
+ {
+  "ID_Asal": "P08",
+  "Jenis_Asal": "Tempat Pembakaran Sampah",
+  "ID_Dekat": "P07",
+  "Jns_Dekat": "TPS",
+  "Jarak_m": 357.81,
+  "Timbal_Blk": "Ya"
+ },
+ {
+  "ID_Asal": "P09",
+  "Jenis_Asal": "Pembuangan Sampah Liar",
+  "ID_Dekat": "P01",
+  "Jns_Dekat": "Bank Sampah",
+  "Jarak_m": 1115.8,
+  "Timbal_Blk": "Tidak"
+ },
+ {
+  "ID_Asal": "P10",
+  "Jenis_Asal": "TPS",
+  "ID_Dekat": "P02",
+  "Jns_Dekat": "TPS",
+  "Jarak_m": 295.84,
+  "Timbal_Blk": "Ya"
+ },
+ {
+  "ID_Asal": "P11",
+  "Jenis_Asal": "TPS",
+  "ID_Dekat": "P24",
+  "Jns_Dekat": "Pembuangan Sampah Liar",
+  "Jarak_m": 145.99,
+  "Timbal_Blk": "Ya"
+ },
+ {
+  "ID_Asal": "P12",
+  "Jenis_Asal": "Pembuangan Sampah Liar",
+  "ID_Dekat": "P11",
+  "Jns_Dekat": "TPS",
+  "Jarak_m": 195.08,
+  "Timbal_Blk": "Tidak"
+ },
+ {
+  "ID_Asal": "P13",
+  "Jenis_Asal": "Bank Sampah",
+  "ID_Dekat": "P14",
+  "Jns_Dekat": "Pembuangan Sampah Liar",
+  "Jarak_m": 266.84,
+  "Timbal_Blk": "Ya"
+ },
+ {
+  "ID_Asal": "P14",
+  "Jenis_Asal": "Pembuangan Sampah Liar",
+  "ID_Dekat": "P13",
+  "Jns_Dekat": "Bank Sampah",
+  "Jarak_m": 266.84,
+  "Timbal_Blk": "Ya"
+ },
+ {
+  "ID_Asal": "P15",
+  "Jenis_Asal": "Pembuangan Sampah Liar",
+  "ID_Dekat": "P20",
+  "Jns_Dekat": "Bank Sampah",
+  "Jarak_m": 253.81,
+  "Timbal_Blk": "Ya"
+ },
+ {
+  "ID_Asal": "P16",
+  "Jenis_Asal": "TPS",
+  "ID_Dekat": "P27",
+  "Jns_Dekat": "Bank Sampah",
+  "Jarak_m": 291.04,
+  "Timbal_Blk": "Ya"
+ },
+ {
+  "ID_Asal": "P17",
+  "Jenis_Asal": "Pembuangan Sampah Liar",
+  "ID_Dekat": "P18",
+  "Jns_Dekat": "TPS",
+  "Jarak_m": 1253.73,
+  "Timbal_Blk": "Ya"
+ },
+ {
+  "ID_Asal": "P18",
+  "Jenis_Asal": "TPS",
+  "ID_Dekat": "P17",
+  "Jns_Dekat": "Pembuangan Sampah Liar",
+  "Jarak_m": 1253.73,
+  "Timbal_Blk": "Ya"
+ },
+ {
+  "ID_Asal": "P19",
+  "Jenis_Asal": "TPS",
+  "ID_Dekat": "P20",
+  "Jns_Dekat": "Bank Sampah",
+  "Jarak_m": 298.09,
+  "Timbal_Blk": "Tidak"
+ },
+ {
+  "ID_Asal": "P20",
+  "Jenis_Asal": "Bank Sampah",
+  "ID_Dekat": "P15",
+  "Jns_Dekat": "Pembuangan Sampah Liar",
+  "Jarak_m": 253.81,
+  "Timbal_Blk": "Ya"
+ },
+ {
+  "ID_Asal": "P21",
+  "Jenis_Asal": "Bank Sampah",
+  "ID_Dekat": "P23",
+  "Jns_Dekat": "Bank Sampah",
+  "Jarak_m": 8.91,
+  "Timbal_Blk": "Ya"
+ },
+ {
+  "ID_Asal": "P22",
+  "Jenis_Asal": "Bank Sampah",
+  "ID_Dekat": "P21",
+  "Jns_Dekat": "Bank Sampah",
+  "Jarak_m": 20.88,
+  "Timbal_Blk": "Tidak"
+ },
+ {
+  "ID_Asal": "P23",
+  "Jenis_Asal": "Bank Sampah",
+  "ID_Dekat": "P21",
+  "Jns_Dekat": "Bank Sampah",
+  "Jarak_m": 8.91,
+  "Timbal_Blk": "Ya"
+ },
+ {
+  "ID_Asal": "P24",
+  "Jenis_Asal": "Pembuangan Sampah Liar",
+  "ID_Dekat": "P11",
+  "Jns_Dekat": "TPS",
+  "Jarak_m": 145.99,
+  "Timbal_Blk": "Ya"
+ },
+ {
+  "ID_Asal": "P25",
+  "Jenis_Asal": "Bank Sampah",
+  "ID_Dekat": "P26",
+  "Jns_Dekat": "Bank Sampah",
+  "Jarak_m": 10.27,
+  "Timbal_Blk": "Ya"
+ },
+ {
+  "ID_Asal": "P26",
+  "Jenis_Asal": "Bank Sampah",
+  "ID_Dekat": "P25",
+  "Jns_Dekat": "Bank Sampah",
+  "Jarak_m": 10.27,
+  "Timbal_Blk": "Ya"
+ },
+ {
+  "ID_Asal": "P27",
+  "Jenis_Asal": "Bank Sampah",
+  "ID_Dekat": "P16",
+  "Jns_Dekat": "TPS",
+  "Jarak_m": 291.04,
+  "Timbal_Blk": "Ya"
+ },
+ {
+  "ID_Asal": "P28",
+  "Jenis_Asal": "TPS",
+  "ID_Dekat": "P29",
+  "Jns_Dekat": "TPS",
+  "Jarak_m": 14.91,
+  "Timbal_Blk": "Ya"
+ },
+ {
+  "ID_Asal": "P29",
+  "Jenis_Asal": "TPS",
+  "ID_Dekat": "P28",
+  "Jns_Dekat": "TPS",
+  "Jarak_m": 14.91,
+  "Timbal_Blk": "Ya"
+ },
+ {
+  "ID_Asal": "P30",
+  "Jenis_Asal": "TPS",
+  "ID_Dekat": "P11",
+  "Jns_Dekat": "TPS",
+  "Jarak_m": 1017.01,
+  "Timbal_Blk": "Tidak"
+ }
+]

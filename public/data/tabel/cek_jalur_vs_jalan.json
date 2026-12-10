@@ -1,0 +1,37 @@
+[
+ {
+  "Kode_Jalur": "L01",
+  "Panjang_m": 95,
+  "Jarak_Rata_m": 22.8,
+  "Jarak_Maks_m": 50.0,
+  "Hasil": "Menyimpang dari jalan RBI >25 m: perlu diperiksa"
+ },
+ {
+  "Kode_Jalur": "L02",
+  "Panjang_m": 141,
+  "Jarak_Rata_m": 2.9,
+  "Jarak_Maks_m": 18.2,
+  "Hasil": "Mengikuti jalan (maks <=25 m)"
+ },
+ {
+  "Kode_Jalur": "L03",
+  "Panjang_m": 139,
+  "Jarak_Rata_m": 1.6,
+  "Jarak_Maks_m": 4.7,
+  "Hasil": "Mengikuti jalan (maks <=25 m)"
+ },
+ {
+  "Kode_Jalur": "L04",
+  "Panjang_m": 325,
+  "Jarak_Rata_m": 2.2,
+  "Jarak_Maks_m": 9.1,
+  "Hasil": "Mengikuti jalan (maks <=25 m)"
+ },
+ {
+  "Kode_Jalur": "L05",
+  "Panjang_m": 13,
+  "Jarak_Rata_m": 1.6,
+  "Jarak_Maks_m": 4.7,
+  "Hasil": "Mengikuti jalan (maks <=25 m)"
+ }
+]

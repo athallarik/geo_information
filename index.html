@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SIG Persampahan Kota Pekanbaru</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Crect width=%2724%27 height=%2724%27 rx=%276%27 fill=%27%230f766e%27/%3E%3Cpath d=%27M7 8h10M16 8v9a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1V8M10 8V6h4v2%27 stroke=%27white%27 stroke-width=%271.8%27 fill=%27none%27 stroke-linecap=%27round%27/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <!-- ===================== NAVIGASI ===================== -->
+  <header id="topnav">
+    <a class="nav-brand" href="#home">
+      <span class="nav-logo" data-icon="trash" data-size="22"></span>
+      <span><b>SIG Persampahan</b><small>Kota Pekanbaru</small></span>
+    </a>
+    <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Menu" data-icon="menu"></button>
+    <nav id="nav-links">
+      <a href="#home" data-route="home"><span data-icon="home" data-size="17"></span>Home</a>
+      <a href="#peta" data-route="peta"><span data-icon="map" data-size="17"></span>Peta Persebaran</a>
+      <a href="#dashboard" data-route="dashboard"><span data-icon="chart" data-size="17"></span>Dashboard Statistik</a>
+      <a href="#analisis" data-route="analisis"><span data-icon="network" data-size="17"></span>Hasil Analisis Spasial</a>
+      <a href="#tentang" data-route="tentang"><span data-icon="info" data-size="17"></span>Tentang dan Metodologi</a>
+    </nav>
+  </header>
+
+  <!-- ===================== HOME ===================== -->
+  <main id="view-home" class="view page" data-view="home">
+    <section class="hero">
+      <div class="sheet">
+        <!-- Garis tepi lembar peta + label graticule (gaya peta RBI) -->
+        <div class="neat" aria-hidden="true">
+          <span class="tk tk-t" style="left:18%">101°21′ BT</span>
+          <span class="tk tk-t" style="left:50%">101°27′ BT</span>
+          <span class="tk tk-t" style="left:82%">101°33′ BT</span>
+          <span class="tk tk-l" style="top:30%">0°36′ LU</span>
+          <span class="tk tk-l" style="top:72%">0°30′ LU</span>
+          <span class="tk tk-r" style="top:30%">0°36′ LU</span>
+          <span class="tk tk-r" style="top:72%">0°30′ LU</span>
+        </div>
+        <svg class="contours" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs><path id="cl" d="M-60 0C-58-34-30-58 6-56 44-54 70-30 64 2 58 36 28 58-8 54-42 50-62 30-60 0Z"/></defs>
+          <g fill="none" stroke="currentColor" stroke-width="1">
+            <use href="#cl" transform="translate(1010 150) rotate(-18) scale(.9 .45)"/><use href="#cl" transform="translate(1004 156) rotate(-14) scale(1.9 .95)"/>
+            <use href="#cl" transform="translate(996 166) rotate(-10) scale(3 1.5)"/><use href="#cl" transform="translate(986 178) rotate(-6) scale(4.2 2.2)"/>
+            <use href="#cl" transform="translate(972 194) rotate(-2) scale(5.6 3)"/><use href="#cl" transform="translate(956 214) rotate(3) scale(7.2 3.9)"/>
+            <use href="#cl" transform="translate(120 500) rotate(24) scale(1.6 .8)"/><use href="#cl" transform="translate(130 494) rotate(20) scale(3 1.5)"/>
+            <use href="#cl" transform="translate(140 488) rotate(16) scale(4.6 2.4)"/>
+            <path d="M-20 360C180 330 300 400 470 380S760 300 900 360 1120 430 1240 400" stroke-width="2.2" class="river"/>
+          </g>
+        </svg>
+        <div class="hero-in">
+          <div class="hero-text">
+            <p class="hero-tag">WebGIS Kelompok 7, Politeknik Caltex Riau</p>
+            <h1><span class="h1-pre">Sistem Informasi Geografis Pemetaan</span>Persebaran dan Zona Pengaruh Persampahan di Kota Pekanbaru</h1>
+            <p class="hero-lead">Peta interaktif hasil survei lapangan titik persampahan, jalur pengangkutan, dan kawasan sekitar, lengkap dengan hasil analisis spasial (buffer, union, intersect, clustering DBSCAN, near, dan point in polygon kecamatan).</p>
+            <div class="hero-cta">
+              <a class="btn btn-primary btn-lg" href="#peta"><span data-icon="map" data-size="19"></span>Jelajahi peta</a>
+              <a class="btn btn-ghost btn-lg" href="#dashboard"><span data-icon="chart" data-size="19"></span>Lihat statistik</a>
+            </div>
+          </div>
+          <aside class="hero-legend">
+            <h2>Isi peta</h2>
+            <div id="home-kpis" class="hero-kpis"></div>
+            <p class="hero-src">Survei 3 dan 8 Oktober 2026. Sistem koordinat WGS 84 / UTM 47N.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap grid-2 intro">
+      <article class="panel">
+        <h2><span data-icon="book" data-size="20"></span>Tentang SIG Persampahan Kota Pekanbaru</h2>
+        <p>Aplikasi ini memetakan lokasi <b>TPS</b>, <b>Bank Sampah</b>, <b>pembuangan sampah liar</b>, dan <b>tempat pembakaran sampah</b> yang ditemukan saat survei lapangan di Kota Pekanbaru. Setiap titik punya atribut kondisi, volume, keterangan, dan foto lokasi.</p>
+        <p>Data survei diolah menjadi <b>zona pengaruh</b>: buffer 100 m di sekitar titik dan 50 m di sekitar jalur berkondisi buruk. Zona itu lalu ditumpangkan dengan kawasan survei dan batas 12 kecamatan.</p>
+        <p class="note"><span data-icon="info" data-size="16"></span><span>Zona buffer berarti <b>zona kedekatan</b>, bukan bukti pencemaran. Sampel 30 titik dipilih surveyor (tidak acak), jadi pola yang terlihat mencerminkan lokasi survei.</span></p>
+      </article>
+      <article class="panel">
+        <h2><span data-icon="target" data-size="20"></span>Tujuan Pemetaan</h2>
+        <ol class="goals">
+          <li>Memetakan persebaran titik persampahan menurut jenis, kondisi, dan volume.</li>
+          <li>Menentukan zona pengaruh di sekitar titik dan jalur pengangkutan yang berkondisi buruk.</li>
+          <li>Mengetahui kawasan survei yang berada di dalam zona pengaruh (intersect).</li>
+          <li>Mengelompokkan titik yang berdekatan (DBSCAN) dan mencari titik terdekat (near).</li>
+          <li>Merekap jumlah titik per kecamatan sebagai dasar evaluasi pengelolaan sampah.</li>
+        </ol>
+      </article>
+    </section>
+
+    <section class="wrap">
+      <h2 class="sec-title"><span data-icon="database" data-size="20"></span>Informasi Data Survei</h2>
+      <div id="home-data" class="data-cards"></div>
+    </section>
+
+    <section class="wrap">
+      <h2 class="sec-title"><span data-icon="grid" data-size="20"></span>Fitur Aplikasi</h2>
+      <div class="features">
+        <a class="feature" href="#peta"><span class="f-ic" data-icon="map" data-size="24"></span><b>Peta Persebaran</b><p>10 layer, basemap OSM / satelit, filter jenis, kondisi, volume, kecamatan, dan cluster, serta pencarian kode atau nama.</p></a>
+        <a class="feature" href="#peta"><span class="f-ic" data-icon="click" data-size="24"></span><b>Detail Informasi Spasial</b><p>Klik objek untuk melihat atribut, foto survei, titik terdekat, buffer, dan cluster.</p></a>
+        <a class="feature" href="#peta"><span class="f-ic" data-icon="locate" data-size="24"></span><b>Titik Terdekat &amp; Spatial Query</b><p>Lihat titik terdekat dari tabel Near, atau pilih titik dan radius untuk menampilkan titik lain di sekitarnya.</p></a>
+        <a class="feature" href="#dashboard"><span class="f-ic" data-icon="chart" data-size="24"></span><b>Dashboard Statistik</b><p>Jumlah per jenis, kondisi, volume, kecamatan, dan cluster dalam bentuk grafik.</p></a>
+        <a class="feature" href="#analisis"><span class="f-ic" data-icon="network" data-size="24"></span><b>Hasil Analisis Spasial</b><p>Buffer, union, intersect, DBSCAN, near, dan point in polygon kecamatan.</p></a>
+        <a class="feature" href="#tentang"><span class="f-ic" data-icon="book" data-size="24"></span><b>Metodologi &amp; Database</b><p>Parameter analisis, sumber data, keterbatasan, dan basis data PostgreSQL + PostGIS.</p></a>
+      </div>
+    </section>
+    <footer class="foot"><span>SIG Persampahan Kota Pekanbaru</span><span>Kelompok 7, Politeknik Caltex Riau, 2026</span></footer>
+  </main>
+
+  <!-- ===================== PETA ===================== -->
+  <div id="view-peta" class="view" data-view="peta">
+    <aside id="sidebar">
+      <div id="summary" class="kpis"></div>
+
+      <details class="card" open>
+        <summary><span class="card-ic" data-icon="search"></span>Cari lokasi</summary>
+        <div class="card-body">
+          <div class="search">
+            <span data-icon="search" data-size="18"></span>
+            <input id="q" type="search" placeholder="Kode atau nama, mis. P21 atau Ramayana" autocomplete="off" />
+          </div>
+          <div id="q-results" class="q-results"></div>
+        </div>
+      </details>
+
+      <details class="card" open>
+        <summary><span class="card-ic" data-icon="layers"></span>Daftar layer</summary>
+        <div class="card-body">
+          <div class="group-label">Data survei</div>
+          <div id="layers-survei" class="layer-list"></div>
+          <div class="group-label">Batas wilayah</div>
+          <div id="layers-wilayah" class="layer-list"></div>
+          <div class="group-label">Hasil analisis</div>
+          <div id="layers-analisis" class="layer-list"></div>
+          <div class="row-btns">
+            <button id="btn-all-on" class="btn btn-soft" type="button"><span data-icon="check" data-size="16"></span>Semua aktif</button>
+            <button id="btn-all-off" class="btn btn-soft" type="button"><span data-icon="ban" data-size="16"></span>Hanya titik</button>
+          </div>
+        </div>
+      </details>
+
+      <details class="card" open>
+        <summary><span class="card-ic" data-icon="filter"></span>Filter titik persampahan</summary>
+        <div class="card-body">
+          <p id="f-count" class="hint"></p>
+          <div class="field-label">Jenis</div>
+          <div id="f-jenis" class="chips col"></div>
+          <div class="field-label">Kondisi <small class="muted">(titik &amp; jalur)</small></div>
+          <div id="f-kondisi" class="chips"></div>
+          <div class="field-label">Volume <small class="muted">(titik &amp; jalur)</small></div>
+          <div id="f-volume" class="chips"></div>
+          <div class="field-label">Kecamatan <small class="muted">(Ctrl/Shift untuk pilih banyak)</small></div>
+          <select id="f-kecamatan" class="listbox" multiple size="7"></select>
+          <div class="field-label">Cluster DBSCAN <small class="muted">(Ctrl/Shift untuk pilih banyak)</small></div>
+          <select id="f-cluster" class="listbox" multiple size="6"></select>
+          <button id="btn-reset" class="btn btn-outline wide" type="button"><span data-icon="reset" data-size="16"></span>Reset semua filter</button>
+        </div>
+      </details>
+
+      <details class="card" open>
+        <summary><span class="card-ic" data-icon="network"></span>Layer analisis</summary>
+        <div class="card-body">
+          <div id="f-analisis" class="checks"></div>
+        </div>
+      </details>
+
+      <details class="card" open>
+        <summary><span class="card-ic" data-icon="locate"></span>Pencarian titik terdekat</summary>
+        <div class="card-body">
+          <p class="hint">Pilih titik asal dari daftar atau klik tombol lalu klik titik di peta. Hasil diambil dari tabel <b>Near</b> (jarak garis lurus).</p>
+          <div class="near-row">
+            <select id="near-from" class="select"></select>
+            <button id="near-pick" class="btn btn-soft" type="button" title="Pilih titik di peta"><span data-icon="click" data-size="16"></span>Klik peta</button>
+          </div>
+          <div id="near-result"></div>
+        </div>
+      </details>
+
+      <details class="card" open>
+        <summary><span class="card-ic" data-icon="target"></span>Spatial query (radius)</summary>
+        <div class="card-body">
+          <p class="hint">Pilih titik pusat dan radius. Aplikasi menampilkan titik lain di dalam radius itu beserta jaraknya.</p>
+          <div class="near-row">
+            <select id="sq-from" class="select"></select>
+            <button id="sq-pick" class="btn btn-soft" type="button" title="Pilih titik di peta"><span data-icon="click" data-size="16"></span>Klik peta</button>
+          </div>
+          <div class="field-label">Radius</div>
+          <select id="sq-radius" class="select">
+            <option value="100">100 m</option>
+            <option value="250">250 m</option>
+            <option value="500" selected>500 m</option>
+            <option value="1000">1 km</option>
+            <option value="2000">2 km</option>
+          </select>
+          <div id="sq-result"></div>
+        </div>
+      </details>
+
+      <details class="card">
+        <summary><span class="card-ic" data-icon="chart"></span>Ringkasan titik tersaring</summary>
+        <div class="card-body"><div id="stats"></div></div>
+      </details>
+    </aside>
+
+    <div id="map"></div>
+
+    <div class="map-tools">
+      <button id="btn-sidebar" class="tool" type="button" title="Sembunyikan panel" data-icon="panel"></button>
+      <button id="btn-home" class="tool" type="button" title="Zoom ke semua data" data-icon="home"></button>
+      <button id="btn-locate-all" class="tool" type="button" title="Zoom ke titik tersaring" data-icon="zoom"></button>
+    </div>
+    <div id="basemaps" class="basemaps"></div>
+    <div id="legend-card" class="legend-card">
+      <button id="legend-toggle" type="button"><span data-icon="list" data-size="16"></span>Legenda<span class="chev" data-icon="chevR" data-size="16"></span></button>
+      <div id="legend"></div>
+    </div>
+    <div id="pick-banner" class="pick-banner" hidden><span data-icon="click" data-size="18"></span>Klik salah satu titik di peta… <button id="pick-cancel" type="button">Batal</button></div>
+    <aside id="detail" class="detail" aria-live="polite">
+      <div id="detail-body"></div>
+    </aside>
+    <div id="hover-tip" class="hover-tip"></div>
+  </div>
+
+  <!-- ===================== DASHBOARD ===================== -->
+  <main id="view-dashboard" class="view page" data-view="dashboard">
+    <section class="wrap">
+      <div class="page-head">
+        <div>
+          <h1>Dashboard Statistik</h1>
+          <p class="muted">Rekap 30 titik persampahan hasil survei 3 dan 8 Oktober 2026, jalur, kawasan, kecamatan, dan cluster.</p>
+        </div>
+        <a class="btn btn-primary" href="#peta"><span data-icon="map" data-size="17"></span>Buka peta</a>
+      </div>
+      <div id="dash-kpis" class="dash-kpis"></div>
+      <div class="dash-grid">
+        <article class="panel"><h3>Jumlah titik per jenis</h3><div id="ch-jenis"></div></article>
+        <article class="panel"><h3>Kondisi titik</h3><div id="ch-kondisi"></div></article>
+        <article class="panel"><h3>Volume sampah</h3><div id="ch-volume"></div></article>
+        <article class="panel"><h3>Jenis × kondisi</h3><div id="ch-jenis-kondisi"></div></article>
+        <article class="panel span-2"><h3>Jumlah titik per kecamatan</h3><div id="ch-kecamatan"></div></article>
+        <article class="panel"><h3>Jumlah titik per cluster DBSCAN</h3><div id="ch-cluster"></div></article>
+        <article class="panel"><h3>Kondisi jalur survei</h3><div id="ch-jalur"></div></article>
+        <article class="panel span-2"><h3>Tabel data titik persampahan</h3><div id="tbl-titik" class="tbl-wrap"></div></article>
+      </div>
+    </section>
+    <div id="chart-tip" class="hover-tip"></div>
+  </main>
+
+  <!-- ===================== ANALISIS ===================== -->
+  <main id="view-analisis" class="view page" data-view="analisis">
+    <section class="wrap">
+      <div class="page-head">
+        <div>
+          <h1>Hasil Analisis Spasial</h1>
+          <p class="muted">Semua hasil dihitung di WGS 84 / UTM 47N (meter), lalu ditampilkan di peta dalam EPSG:4326.</p>
+        </div>
+      </div>
+      <div id="analisis-body" class="analisis"></div>
+    </section>
+  </main>
+
+  <!-- ===================== TENTANG ===================== -->
+  <main id="view-tentang" class="view page" data-view="tentang">
+    <section class="wrap narrow">
+      <div class="page-head"><div><h1>Tentang dan Metodologi</h1><p class="muted">WebGIS tugas Sistem Informasi Geografis, Kelompok 7, Politeknik Caltex Riau.</p></div></div>
+      <div id="tentang-body"></div>
+    </section>
+  </main>
+
+  <div id="lightbox" class="lightbox" hidden></div>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

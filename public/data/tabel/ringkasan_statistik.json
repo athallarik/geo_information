@@ -1,0 +1,58 @@
+[
+ {
+  "Indikator": "Total titik persampahan",
+  "Nilai": 30.0
+ },
+ {
+  "Indikator": "Total jalur",
+  "Nilai": 5.0
+ },
+ {
+  "Indikator": "Jalur kondisi Buruk",
+  "Nilai": 2.0
+ },
+ {
+  "Indikator": "Total kawasan survei",
+  "Nilai": 5.0
+ },
+ {
+  "Indikator": "Jumlah buffer titik (100 m)",
+  "Nilai": 30.0
+ },
+ {
+  "Indikator": "Jumlah buffer jalur buruk (50 m)",
+  "Nilai": 2.0
+ },
+ {
+  "Indikator": "Titik dengan titik lain <=100 m",
+  "Nilai": 7.0
+ },
+ {
+  "Indikator": "Poligon hasil Union",
+  "Nilai": 42.0
+ },
+ {
+  "Indikator": "Kawasan beririsan dengan buffer",
+  "Nilai": 4.0
+ },
+ {
+  "Indikator": "Cluster DBSCAN (eps 500 m, minPts 2)",
+  "Nilai": 5.0
+ },
+ {
+  "Indikator": "Titik noise",
+  "Nilai": 9.0
+ },
+ {
+  "Indikator": "Jarak Near min (m)",
+  "Nilai": 8.91
+ },
+ {
+  "Indikator": "Jarak Near median (m)",
+  "Nilai": 291.04
+ },
+ {
+  "Indikator": "Jarak Near maks (m)",
+  "Nilai": 1253.73
+ }
+]
